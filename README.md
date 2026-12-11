@@ -6,15 +6,13 @@
   <img alt="HiveMind (Phone App)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivemind-app-dark.svg" width="100%">
 </picture>
 
-<h1>HiveMind (Phone App)</h1>
+<br/>
 
-<p><b>Phone-first web app and iOS Shortcut that routes prompts to on-device Apple Intelligence, Claude, and ChatGPT</b></p>
-
-<p><a href="https://ndabney562.github.io/hivemind-app/"><b>Open App</b></a> · <code>JavaScript · iOS Safari PWA · Apple Shortcuts</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/hivemind-app/"><b>Open App</b></a> · <code>JavaScript · iOS Safari PWA · Apple Shortcuts</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -52,12 +50,16 @@ flowchart LR
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **HiveMind AI (HiveTempo)** | HiveMind AI iOS app landing page & privacy docs | [Live](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site) |
-| **HiveDesign** | Shared SwiftUI design system for Hive apps | [Repository](https://github.com/ndabney562/hive-design) |
-| **HiveKit** | Shared Swift logic & Keychain token sharing | [Repository](https://github.com/ndabney562/hive-kit) |
-| **HiveMind Studio** | HiveMind Studio social publishing platform | [Live](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI iOS app landing page & privacy docs</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveDesign</b><br/><sub>Shared SwiftUI design system for Hive apps</sub><br/><a href="https://github.com/ndabney562/hive-design">Repository</a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>HiveKit</b><br/><sub>Shared Swift logic & Keychain token sharing</sub><br/><a href="https://github.com/ndabney562/hive-kit">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveMind Studio</b><br/><sub>HiveMind Studio social publishing platform</sub><br/><a href="https://ndabney562.github.io/hivemind-studio/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio">Repository</a></td>
+  </tr>
+</table>
 
 <br/>
 
