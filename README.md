@@ -1,10 +1,22 @@
-# HiveMind (Phone App)
+<div align="center">
 
-An iPhone web app that answers with the AIs already on your phone — Apple Intelligence, the Claude app, and the ChatGPT app — under your own sign-ins, with nothing leaving your phone except to those apps. **[Set it up on your iPhone](https://ndabney562.github.io/hivemind-app/get.html)**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivemind-app-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivemind-app-light.svg">
+  <img alt="HiveMind (Phone App)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/hivemind-app-dark.svg" width="100%">
+</picture>
 
-![PWA](https://img.shields.io/badge/Platform-iOS%20Safari%20PWA-D97706?style=flat-square&labelColor=0F172A)
-![Shortcuts](https://img.shields.io/badge/Bridge-Apple%20Shortcuts-D97706?style=flat-square&labelColor=0F172A)
-![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-D97706?style=flat-square&labelColor=0F172A)
+<h1>HiveMind (Phone App)</h1>
+
+<p><b>Phone-first web app and iOS Shortcut that routes prompts to on-device Apple Intelligence, Claude, and ChatGPT</b></p>
+
+<p><a href="https://ndabney562.github.io/hivemind-app/"><b>Open App</b></a> · <code>JavaScript · iOS Safari PWA · Apple Shortcuts</code></p>
+
+<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+
+</div>
+
+<br/>
 
 <img src="icons/icon-180.png" width="90" alt="HiveMind Phone App icon">
 
@@ -35,3 +47,28 @@ flowchart LR
 - `phone.js`, `hm.js`, `setup.js`, `profile.js`, `templates.js`, `reuse.js` — phone routing, onboarding, profile settings, and prompt templates.
 - `compare.js`, `judge.js`, `forecast.js` — side-by-side response comparison, judging, and forecasting helpers.
 - `HiveMind Phone.shortcut`, [shortcut.md](shortcut.md) — Apple Shortcut package and manual build instructions.
+
+<br/>
+
+## Connected Projects
+
+| Project | Relationship | Links |
+|---|---|---|
+| **HiveMind AI (HiveTempo)** | HiveMind AI iOS app landing page & privacy docs | [Live](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site) |
+| **HiveDesign** | Shared SwiftUI design system for Hive apps | [Repository](https://github.com/ndabney562/hive-design) |
+| **HiveKit** | Shared Swift logic & Keychain token sharing | [Repository](https://github.com/ndabney562/hive-kit) |
+| **HiveMind Studio** | HiveMind Studio social publishing platform | [Live](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio) |
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-light.svg">
+  <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
+</picture>
+
+<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+
+</div>
