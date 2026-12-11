@@ -14,8 +14,6 @@
 
 <br/>
 
-<br/>
-
 <img src="icons/icon-180.png" width="90" alt="HiveMind Phone App icon">
 
 ## Setup
@@ -50,16 +48,10 @@ flowchart LR
 
 ## Connected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI iOS app landing page & privacy docs</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveDesign</b><br/><sub>Shared SwiftUI design system for Hive apps</sub><br/><a href="https://github.com/ndabney562/hive-design">Repository</a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><b>HiveKit</b><br/><sub>Shared Swift logic & Keychain token sharing</sub><br/><a href="https://github.com/ndabney562/hive-kit">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveMind Studio</b><br/><sub>HiveMind Studio social publishing platform</sub><br/><a href="https://ndabney562.github.io/hivemind-studio/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivemind-studio">Repository</a></td>
-  </tr>
-</table>
+- **HiveMind AI (HiveTempo)** — HiveMind AI iOS app landing page & privacy docs · [**Live**](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site)
+- **HiveDesign** — Shared SwiftUI design system for Hive apps · [Repository](https://github.com/ndabney562/hive-design)
+- **HiveKit** — Shared Swift logic & Keychain token sharing · [Repository](https://github.com/ndabney562/hive-kit)
+- **HiveMind Studio** — HiveMind Studio social publishing platform · [**Live**](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio)
 
 <br/>
 
