@@ -12,6 +12,9 @@
 
 </div>
 
+> [!TIP]
+> **TL;DR:** An installable iPhone Safari PWA that routes prompts to Apple Intelligence, Claude, and ChatGPT through Apple Shortcuts—with zero intermediary servers.
+
 <br/>
 
 <img src="icons/icon-180.png" width="90" alt="HiveMind Phone App icon">
@@ -28,14 +31,11 @@ Set it up in about 5 minutes by opening `https://ndabney562.github.io/hivemind-a
 
 The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prompts to your installed AI apps through Apple Shortcuts (`HiveMind Phone.shortcut`).
 
-```mermaid
-flowchart LR
-  PWA["HiveMind PWA (index.html & app.js)"] -->|"URL Scheme / Share"| Shortcut["HiveMind Phone Shortcut"]
-  Shortcut -->|"Apple Intelligence"| Apple["On-Device Model"]
-  Shortcut -->|"Claude App"| Claude["Claude"]
-  Shortcut -->|"ChatGPT App"| ChatGPT["ChatGPT"]
-  PWA -->|"Compare & Judge"| Eval["compare.js / judge.js / forecast.js"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-light.svg">
+  <img alt="hivemind-app workflow diagram" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg" width="100%">
+</picture>
 
 ## Files
 
