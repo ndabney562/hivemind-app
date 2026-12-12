@@ -8,12 +8,30 @@
 
 <br/>
 
-<p><a href="https://ndabney562.github.io/hivemind-app/"><b>Open App</b></a> · <code>JavaScript · iOS Safari PWA · Apple Shortcuts</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/hivemind-app/"><b>Open on iPhone</b></a> · <a href="#what-this-is">What This Is</a> · <a href="#how-it-works">How It Works</a> · <a href="#for-developers">For Developers</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
 
-> [!TIP]
-> **TL;DR:** An installable iPhone Safari PWA that routes prompts to Apple Intelligence, Claude, and ChatGPT through Apple Shortcuts—with zero intermediary servers.
+## What This Is
+
+**HiveMind (Phone App)** lets you use Apple Intelligence, Claude, and ChatGPT together from one clean iPhone screen—without paying for any middleman service.
+
+- **Uses the apps you already have:** Connects directly to your own logins on your iPhone.
+- **Private by design:** Your prompts stay on your phone and go straight to the AI app you choose.
+- **5-minute setup:** Open the link in Safari, tap **Share → Add to Home Screen**, and add the free Apple Shortcut.
+
+## How It Works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-light.svg">
+  <img alt="How HiveMind (Phone App) works" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg" width="100%">
+</picture>
+
+
+<a id="for-developers"></a>
+<details>
+<summary><b>For Developers — Technical Architecture, Setup &amp; Tests</b></summary>
 
 <br/>
 
@@ -31,12 +49,6 @@ Set it up in about 5 minutes by opening `https://ndabney562.github.io/hivemind-a
 
 The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prompts to your installed AI apps through Apple Shortcuts (`HiveMind Phone.shortcut`).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-light.svg">
-  <img alt="hivemind-app workflow diagram" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/diagrams/hivemind-app-dark.svg" width="100%">
-</picture>
-
 ## Files
 
 - `index.html`, `get.html`, `app.css`, `app.js`, `sw.js`, `manifest.webmanifest` — installable PWA shell and offline service worker.
@@ -44,14 +56,14 @@ The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prom
 - `compare.js`, `judge.js`, `forecast.js` — side-by-side response comparison, judging, and forecasting helpers.
 - `HiveMind Phone.shortcut`, [shortcut.md](shortcut.md) — Apple Shortcut package and manual build instructions.
 
-<br/>
+</details>
 
 ## Connected Projects
 
-- **HiveMind AI (HiveTempo)** — HiveMind AI iOS app landing page & privacy docs · [**Live**](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site)
-- **HiveDesign** — Shared SwiftUI design system for Hive apps · [Repository](https://github.com/ndabney562/hive-design)
-- **HiveKit** — Shared Swift logic & Keychain token sharing · [Repository](https://github.com/ndabney562/hive-kit)
-- **HiveMind Studio** — HiveMind Studio social publishing platform · [**Live**](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio)
+- **HiveTempo Studio** — iPhone studio for social publishing and AI coaching · [**Try it**](https://ndabney562.github.io/hivetempo-site/) · [About](https://github.com/ndabney562/hivetempo-site)
+- **Agent Builder** — Hatch a custom AI helper in 9 easy steps · [**Try it**](https://agent-builder.drapery-21-land.workers.dev) · [About](https://github.com/ndabney562/agent-builder)
+- **HiveDesign** — Shared visual look for all Hive Apple apps · [About](https://github.com/ndabney562/hive-design)
+- **HiveKit** — Shared sync engine for all Hive Apple apps · [About](https://github.com/ndabney562/hive-kit)
 
 <br/>
 
@@ -63,6 +75,6 @@ The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prom
   <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
 </picture>
 
-<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+<sub><a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Brooklyn, NY</sub>
 
 </div>
