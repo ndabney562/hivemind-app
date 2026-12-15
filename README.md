@@ -20,6 +20,12 @@
 - **Private by design:** Your prompts stay on your phone and go straight to the AI app you choose.
 - **5-minute setup:** Open the link in Safari, tap **Share → Add to Home Screen**, and add the free Apple Shortcut.
 
+## Preview
+
+<div align="center">
+  <img src="docs/screenshots/hivemind-iphone-ui.jpg" width="320" alt="HiveMind dark-mode iPhone chat screen">
+</div>
+
 ## How It Works
 
 <picture>
