@@ -66,7 +66,7 @@ The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prom
 
 ## Connected Projects
 
-- **HiveTempo Studio** — iPhone studio for social publishing and AI coaching · [**Try it**](https://ndabney562.github.io/hivetempo-site/) · [About](https://github.com/ndabney562/hivetempo-site)
+- **HiveGrind (HiveMind AI)** — iPhone studio for social publishing and AI coaching · [**Try it**](https://ndabney562.github.io/hivetempo-site/) · [About](https://github.com/ndabney562/hivetempo-site)
 - **Agent Builder** — Hatch a custom AI helper in 9 easy steps · [**Try it**](https://agent-builder.drapery-21-land.workers.dev) · [About](https://github.com/ndabney562/agent-builder)
 - **HiveDesign** — Shared visual look for all Hive Apple apps · [About](https://github.com/ndabney562/hive-design)
 - **HiveKit** — Shared sync engine for all Hive Apple apps · [About](https://github.com/ndabney562/hive-kit)
