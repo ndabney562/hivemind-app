@@ -66,7 +66,7 @@ The PWA runs locally in Safari (`index.html`, `app.js`, `sw.js`) and routes prom
 
 ## Connected Projects
 
-- **HiveMind AI** — the full iPhone and Mac app (private beta); this web app is a small separate companion to it · [About](https://github.com/ndabney562/hivegrind-site)
+- **HiveMind AI** — the full iPhone and Mac app (private beta); this web app is a small separate companion to it · [About](https://ndabney562.github.io/hivegrind-site/)
 - **Agent Builder** — Hatch a custom AI helper in 9 easy steps · [**Try it**](https://agent-builder.drapery-21-land.workers.dev) · [About](https://github.com/ndabney562/agent-builder)
 
 <br/>
